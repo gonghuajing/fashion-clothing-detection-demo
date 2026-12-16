@@ -1,0 +1,8 @@
+# 本机测试通过版本:
+#   Python 3.13 / torch 2.x / torchvision 0.x / pillow / numpy
+# 如需完全复现, 可把下面四行改成 == 固定版本
+
+torch>=2.2
+torchvision>=0.17
+pillow>=10.0
+numpy>=1.24

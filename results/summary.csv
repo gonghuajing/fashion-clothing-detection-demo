@@ -1,0 +1,7 @@
+﻿image,boxes,detections,mask_pixels,seconds
+01_street_full.jpg,4,person:0.998; handbag:0.983; handbag:0.739; suitcase:0.666,83052,3.57
+02_coat_tote.jpg,2,person:0.999; handbag:0.893,137429,3.49
+03_runway_black.jpg,3,person:0.999; person:0.968; person:0.955,233924,3.54
+04_runway_half.jpg,2,person:1.000; handbag:0.604,170855,3.69
+05_runway_street.jpg,3,person:0.999; person:0.552; tie:0.535,60368,3.95
+06_group.jpg,4,person:0.998; person:0.998; person:0.997; person:0.632,227942,4.56
